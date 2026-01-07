@@ -34,10 +34,9 @@ function App() {
   return (
     <div className="centered-container">
       <div className="content">
-        <img src="/G9LPoh2XMAAppjy.jpg" alt="Birthday" className="birthday-image" />
+        <img src="/file.jpg" alt="Birthday" className="birthday-image" />
 
         <h1 className="main-title">Happy Birthday Esin!</h1>
-        <p className="subtitle">Celebrating a special day</p>
 
         <div className="countdown">
           <div className="countdown-item">
@@ -60,8 +59,6 @@ function App() {
             <div className="countdown-label">Seconds</div>
           </div>
         </div>
-
-        <p className="countdown-subtitle">Until May 21st, 2026</p>
       </div>
     </div>
   )
